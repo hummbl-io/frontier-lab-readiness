@@ -1,0 +1,22 @@
+{
+  "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  "runs": 1,
+  "max_tokens": 128,
+  "trimmed_count": 1,
+  "avg_throughput_tok_per_sec": 15.93108826486474,
+  "avg_ttft_sec": 6.3163332999974955,
+  "avg_total_time_sec": 7.281360699998913,
+  "avg_tokens_generated": 116,
+  "raw_runs": [
+    {
+      "total_time_sec": 7.281360699998913,
+      "ttft_sec": 6.3163332999974955,
+      "tokens_generated": 116,
+      "throughput_tok_per_sec": 15.93108826486474,
+      "response": "Attention mechanisms are a key component to understanding transformer models, components they allow each to weigh the importance of different0 tokens in respect to to others. This is particularly useful for tasks like language modeling where the meaning of a token can depend on its context context.\n\n around it.\n\n The attention mechanism works by computing a score or between each query token token and key value all key value value value, then scores are used to weight the the key key key key key key key key key key key key key key key key key key key key key key key key key key key key key key key"
+    }
+  ],
+  "timestamp": "2026-06-17T11:03:37.350121Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}

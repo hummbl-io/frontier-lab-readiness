@@ -1,0 +1,29 @@
+{
+  "n_params": 33729,
+  "train_tokens": 4005888,
+  "best_val_loss": 2.514811396598816,
+  "elapsed_sec": 30.132062196731567,
+  "history": [
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train_loss": 2.6609458923339844,
+      "val_loss": 2.6748317956924437
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train_loss": 2.5065102577209473,
+      "val_loss": 2.514811396598816
+    }
+  ],
+  "config": {
+    "embed_dim": 32,
+    "num_layers": 2,
+    "num_heads": 2,
+    "mlp_dim": 128,
+    "vocab_size": 65,
+    "max_len": 128
+  },
+  "vocab_size": 65
+}

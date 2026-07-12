@@ -1,0 +1,50 @@
+{
+  "model": "hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M",
+  "runs": 5,
+  "max_tokens": 256,
+  "trimmed_count": 3,
+  "avg_throughput_tok_per_sec": 244.75153019555847,
+  "avg_ttft_sec": 0.21756256666897875,
+  "avg_total_time_sec": 1.0502193666688981,
+  "avg_tokens_generated": 257,
+  "raw_runs": [
+    {
+      "total_time_sec": 8.503561600002286,
+      "ttft_sec": 7.6488451000041096,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 30.222630479907494,
+      "response": "<think>\nWe need to produce an answer that explains concept of attention mechanisms in transformer models: self-attention allows each token to attend to all other tokens; how query-key-value decomposition works mathematically; why multi-head attention is used instead of single operation. Provide concrete numerical example with small sequence, illustrate computation.\n\nConstraints: No extra formatting unless asked. The user didn't ask for markdown, but we can use plain text. However the instruction says avoid using formatting (bold, italic, underline, markdown) unless explicitly asked. So we should not use markdown syntax like ** or * or backticks? Actually code blocks are often formatted with triple backticks; that's a type of markdown. The user didn't ask for code block but they might expect some representation. However the instruction says avoid formatting unless explicitly asked. So better to present plain text, maybe using simple notation and numbers.\n\nWe need to include mathematical expressions: Q = XW_Q etc. Provide explanation step by step. Provide a small sequence example (e.g., three tokens). Show matrix multiplication steps for self-attention with query-key-value decomposition, scaling factor sqrt(d_k), dot product, softmax, weighted sum.\n\nExplain multi-head attention: multiple independent attention heads to capture different relationships; each head has"
+    },
+    {
+      "total_time_sec": 1.0686302000030992,
+      "ttft_sec": 0.2256176000009873,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 240.49479417599716,
+      "response": "<think>\nWe need to produce an answer that explains concept of attention mechanisms in transformer models: self-attention allows each token to attend to all other tokens; how query-key-value decomposition works mathematically; why multi-head attention is used instead of single operation. Provide concrete numerical example with small sequence, illustrate computation.\n\nConstraints: No extra formatting unless asked. The user didn't ask for markdown, but we can use plain text. However the instruction says avoid using formatting (bold, italic, underline, markdown) unless explicitly asked. So we should not use markdown syntax like ** or * or backticks? Actually code blocks are often formatted with triple backticks; that's a type of markdown. The user didn't ask for code block but they might expect some representation. However the instruction says avoid formatting unless explicitly asked. So better to present plain text, maybe using simple notation and numbers.\n\nWe need to include mathematical expressions: Q = XW_Q etc. Provide explanation step by step. Provide a small sequence example (e.g., three tokens). Show matrix multiplication steps for self-attention with query-key-value decomposition, scaling factor sqrt(d_k), dot product, softmax, weighted sum.\n\nExplain multi-head attention: multiple independent attention heads to capture different relationships; each head has"
+    },
+    {
+      "total_time_sec": 1.0457937000028323,
+      "ttft_sec": 0.2151030000022729,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 245.74636469822295,
+      "response": "<think>\nWe need to produce an answer that explains concept of attention mechanisms in transformer models: self-attention allows each token to attend to all other tokens; how query-key-value decomposition works mathematically; why multi-head attention is used instead of single operation. Provide concrete numerical example with small sequence, illustrate computation.\n\nConstraints: No extra formatting unless asked. The user didn't ask for markdown, but we can use plain text. However the instruction says avoid using formatting (bold, italic, underline, markdown) unless explicitly asked. So we should not use markdown syntax like ** or * or backticks? Actually code blocks are often formatted with triple backticks; that's a type of markdown. The user didn't ask for code block but they might expect some representation. However the instruction says avoid formatting unless explicitly asked. So better to present plain text, maybe using simple notation and numbers.\n\nWe need to include mathematical expressions: Q = XW_Q etc. Provide explanation step by step. Provide a small sequence example (e.g., three tokens). Show matrix multiplication steps for self-attention with query-key-value decomposition, scaling factor sqrt(d_k), dot product, softmax, weighted sum.\n\nExplain multi-head attention: multiple independent attention heads to capture different relationships; each head has"
+    },
+    {
+      "total_time_sec": 1.0277407000030507,
+      "ttft_sec": 0.20805809999728808,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 250.0630752477129,
+      "response": "<think>\nWe need to produce an answer that explains concept of attention mechanisms in transformer models: self-attention allows each token to attend to all other tokens; how query-key-value decomposition works mathematically; why multi-head attention is used instead of single operation. Provide concrete numerical example with small sequence, illustrate computation.\n\nConstraints: No extra formatting unless asked. The user didn't ask for markdown, but we can use plain text. However the instruction says avoid using formatting (bold, italic, underline, markdown) unless explicitly asked. So we should not use markdown syntax like ** or * or backticks? Actually code blocks are often formatted with triple backticks; that's a type of markdown. The user didn't ask for code block but they might expect some representation. However the instruction says avoid formatting unless explicitly asked. So better to present plain text, maybe using simple notation and numbers.\n\nWe need to include mathematical expressions: Q = XW_Q etc. Provide explanation step by step. Provide a small sequence example (e.g., three tokens). Show matrix multiplication steps for self-attention with query-key-value decomposition, scaling factor sqrt(d_k), dot product, softmax, weighted sum.\n\nExplain multi-head attention: multiple independent attention heads to capture different relationships; each head has"
+    },
+    {
+      "total_time_sec": 1.036234200000763,
+      "ttft_sec": 0.21196710000367602,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 248.01343171245534,
+      "response": "<think>\nWe need to produce an answer that explains concept of attention mechanisms in transformer models: self-attention allows each token to attend to all other tokens; how query-key-value decomposition works mathematically; why multi-head attention is used instead of single operation. Provide concrete numerical example with small sequence, illustrate computation.\n\nConstraints: No extra formatting unless asked. The user didn't ask for markdown, but we can use plain text. However the instruction says avoid using formatting (bold, italic, underline, markdown) unless explicitly asked. So we should not use markdown syntax like ** or * or backticks? Actually code blocks are often formatted with triple backticks; that's a type of markdown. The user didn't ask for code block but they might expect some representation. However the instruction says avoid formatting unless explicitly asked. So better to present plain text, maybe using simple notation and numbers.\n\nWe need to include mathematical expressions: Q = XW_Q etc. Provide explanation step by step. Provide a small sequence example (e.g., three tokens). Show matrix multiplication steps for self-attention with query-key-value decomposition, scaling factor sqrt(d_k), dot product, softmax, weighted sum.\n\nExplain multi-head attention: multiple independent attention heads to capture different relationships; each head has"
+    }
+  ],
+  "timestamp": "2026-06-17T11:04:38.028836Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}

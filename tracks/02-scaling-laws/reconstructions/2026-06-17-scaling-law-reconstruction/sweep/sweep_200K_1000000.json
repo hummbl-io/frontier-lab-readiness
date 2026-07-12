@@ -1,0 +1,16 @@
+{
+  "n_params": 33729,
+  "train_tokens": 1007616,
+  "best_val_loss": Infinity,
+  "elapsed_sec": 9.72999358177185,
+  "history": [],
+  "config": {
+    "embed_dim": 32,
+    "num_layers": 2,
+    "num_heads": 2,
+    "mlp_dim": 128,
+    "vocab_size": 65,
+    "max_len": 128
+  },
+  "vocab_size": 65
+}

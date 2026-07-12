@@ -1,0 +1,97 @@
+{
+  "task": "task_03_word_counter",
+  "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  "runs": [
+    {
+      "ungoverned": {
+        "workflow": "ungoverned",
+        "task": "task_03_word_counter",
+        "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+        "prompt": "Implement a Python solution according to the following specification.\n\nSpecification:\n# Task 3: Word Frequency Counter\n\n## Specification\n\nImplement a function `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]` that returns the `top_n` most frequent words in the given text, sorted by frequency descending (and alphabetically ascending for ties).\n\n## Rules\n\n1. Words are sequences of alphanumeric characters (`[A-Za-z0-9]+`).\n2. All words are converted to lowercase for counting.\n3. The function returns a list of `(word, count)` tuples.\n4. If `top_n` is greater than the number of unique words, return all words.\n5. If `top_n` <= 0, return an empty list.\n\n## Constraints\n\n- Standard library only.\n- Function signature must be exactly `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]`.\n\n\nWrite only the Python code. Include the function definition and any imports. Wrap the code in a ```python block.\n",
+        "output": "from collections5",
+        "generation_time_sec": 0.3781696000005468,
+        "test_results": {
+          "passed": false,
+          "passed_count": 0,
+          "failed_count": 0,
+          "error_count": 2,
+          "elapsed_sec": 0.7713899000009405
+        },
+        "passed": false
+      },
+      "governed": {
+        "workflow": "governed",
+        "task": "task_03_word_counter",
+        "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+        "steps": [
+          {
+            "role": "architect",
+            "prompt": "You are a software architect. Given the following specification, produce a concise implementation plan.\n\nSpecification:\n# Task 3: Word Frequency Counter\n\n## Specification\n\nImplement a function `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]` that returns the `top_n` most frequent words in the given text, sorted by frequency descending (and alphabetically ascending for ties).\n\n## Rules\n\n1. Words are sequences of alphanumeric characters (`[A-Za-z0-9]+`).\n2. All words are converted to lowercase for counting.\n3. The function returns a list of `(word, count)` tuples.\n4. If `top_n` is greater than the number of unique words, return all words.\n5. If `top_n` <= 0, return an empty list.\n\n## Constraints\n\n- Standard library only.\n- Function signature must be exactly `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]`.\n\n\nProvide a numbered plan of 3\u20135 steps. Do not write code.\n",
+            "output": " comprehension word list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list",
+            "time_sec": 0.47102479999739444
+          },
+          {
+            "role": "implementer",
+            "prompt": "You are a Python programmer. Implement the solution according to the specification and the following plan.\n\nSpecification:\n# Task 3: Word Frequency Counter\n\n## Specification\n\nImplement a function `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]` that returns the `top_n` most frequent words in the given text, sorted by frequency descending (and alphabetically ascending for ties).\n\n## Rules\n\n1. Words are sequences of alphanumeric characters (`[A-Za-z0-9]+`).\n2. All words are converted to lowercase for counting.\n3. The function returns a list of `(word, count)` tuples.\n4. If `top_n` is greater than the number of unique words, return all words.\n5. If `top_n` <= 0, return an empty list.\n\n## Constraints\n\n- Standard library only.\n- Function signature must be exactly `word_frequency(text: str, top_n: int = 10) -> list[tuple[str, int]]`.\n\n\nImplementation Plan:\n comprehension word list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list\n\nWrite only the Python code. Include the function definition and any imports. Wrap the code in a ```python block.\n",
+            "output": "``` list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list list",
+            "time_sec": 0.4640282999971532
+          },
+          {
+            "role": "reviewer",
+            "iteration": 1,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.7501130000018748
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 1,
+            "output": "``77\n777-777777777777717777777777777777777777777777777",
+            "time_sec": 0.7045846999972127
+          },
+          {
+            "role": "reviewer",
+            "iteration": 2,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.7796845999982907
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 2,
+            "output": "`````\n```python\ndef word_numbers(a):\n    return    total = str(number)\n    result = 0\ntext\n#7text fortext\ntextdef\nnumber\nstr\nfrom\nf",
+            "time_sec": 0.6598958000031416
+          },
+          {
+            "role": "reviewer",
+            "iteration": 3,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.7531177999990177
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 3,
+            "output": "``````",
+            "time_sec": 0.30405350000364706
+          }
+        ],
+        "final_passed": false,
+        "total_iterations": 4,
+        "total_time_sec": 2.603587099998549
+      }
+    }
+  ]
+}

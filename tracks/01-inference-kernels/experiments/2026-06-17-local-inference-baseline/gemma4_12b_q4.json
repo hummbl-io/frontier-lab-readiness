@@ -1,0 +1,50 @@
+{
+  "model": "hf.co/unsloth/gemma-4-12B-it-qat-GGUF:UD-Q4_K_XL",
+  "runs": 5,
+  "max_tokens": 256,
+  "trimmed_count": 3,
+  "avg_throughput_tok_per_sec": 61.39308690102869,
+  "avg_ttft_sec": 0.4779717000007319,
+  "avg_total_time_sec": 4.186327433334857,
+  "avg_tokens_generated": 257,
+  "raw_runs": [
+    {
+      "total_time_sec": 13.556456600003003,
+      "ttft_sec": 9.792541700000584,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 18.957756262056197,
+      "response": "<|channel>thought\n<channel|>To understand the Transformer architecture, one must view **Attention** as a mechanism that allows a model to dynamically \"focus\" on different parts of an input sequence depending on the context.\n\n---\n\n### 1. The Concept: Self-Attention\nIn traditional RNNs, words are processed sequentially, making it hard to remember long-range dependencies. In a Transformer, **Self-Attention** allows every token in a sequence to \"look at\" every other token simultaneously.\n\nImagine the sentence: *\"The animal didn't cross the street because it was too tired.\"*\nWhen processing the word **\"it\"**, self-attention allows the model to assign a high weight to **\"animal\"**. This creates a mathematical representation of \"it\" that is enriched with the meaning of \"animal,\" effectively capturing context.\n\n---\n\n### 2. The Mathematical Framework: Query, Key, and Value\nTo compute this relationship, each input token (represented as a vector $x$) is projected into three different spaces using learned weight matrices ($W^Q, W^K, W^V$):\n\n1.  **Query ($Q$):** \"What am I looking for?\" (The current word's search criteria).\n"
+    },
+    {
+      "total_time_sec": 4.181131900004402,
+      "ttft_sec": 0.47929120000480907,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 61.4666090777307,
+      "response": "<|channel>thought\n<channel|>To understand the Transformer architecture, one must view **Attention** as a dynamic weighting system. It allows the model to decide which parts of an input sequence are relevant to the current word being processed, regardless of how far apart they are in the sentence.\n\n---\n\n### 1. The Concept: Self-Attention\nIn traditional RNNs, words are processed sequentially (left to right), meaning the \"memory\" of the first word fades by the time the model reaches the tenth. \n\n**Self-attention** breaks this bottleneck. It allows every token in a sequence to \"look at\" every other token simultaneously. For example, in the sentence *\"The animal didn't cross the street because it was too tired,\"* self-attention allows the model to associate the word **\"it\"** strongly with **\"animal\"** rather than \"street.\"\n\n### 2. The Mathematical Mechanism: Query, Key, and Value\nTo achieve this, each token is transformed into three distinct vectors using learned weight matrices ($W^Q, W^K, W^V$):\n\n1.  **Query ($Q$):** What am I looking for? (The current word's \"search criteria\").\n2.  **"
+    },
+    {
+      "total_time_sec": 4.223052599998482,
+      "ttft_sec": 0.49655779999739025,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 60.856452510227406,
+      "response": "<|channel>thought\n<channel|>To understand the Transformer architecture, one must view **Attention** as a dynamic weighting system. It allows the model to decide which parts of an input sequence are relevant to the current word being processed, regardless of how far apart they are in the sentence.\n\n---\n\n### 1. The Concept: Self-Attention\nIn traditional RNNs, words are processed sequentially (left to right), meaning the \"memory\" of the first word fades by the time the model reaches the tenth. \n\n**Self-attention** breaks this bottleneck. It allows every token in a sequence to \"look at\" every other token simultaneously. For example, in the sentence *\"The animal didn't cross the street because it was too tired,\"* self-attention allows the model to associate the word **\"it\"** strongly with **\"animal\"** rather than \"street.\"\n\n### 2. The Mathematical Mechanism: Query, Key, and Value\nTo achieve this, each token is transformed into three distinct vectors using learned weight matrices ($W^Q, W^K, W^V$):\n\n1.  **Query ($Q$):** What am I looking for? (The current word's \"search criteria\").\n2.  **"
+    },
+    {
+      "total_time_sec": 4.138714200002141,
+      "ttft_sec": 0.45207510000182083,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 62.0965806239694,
+      "response": "<|channel>thought\n<channel|>To understand the Transformer architecture, one must view **Attention** as a dynamic weighting system. It allows the model to decide which parts of an input sequence are relevant to the current word being processed, regardless of how far apart they are in the sentence.\n\n---\n\n### 1. The Concept: Self-Attention\nIn traditional RNNs, words are processed sequentially (left to right), meaning the \"memory\" of the first word fades by the time the model reaches the tenth. \n\n**Self-attention** breaks this bottleneck. It allows every token in a sequence to \"look at\" every other token simultaneously. For example, in the sentence *\"The animal didn't cross the street because it was too tired,\"* self-attention allows the model to associate the word **\"it\"** strongly with **\"animal\"** rather than \"street.\"\n\n### 2. The Mathematical Mechanism: Query, Key, and Value\nTo achieve this, each token is transformed into three distinct vectors using learned weight matrices ($W^Q, W^K, W^V$):\n\n1.  **Query ($Q$):** What am I looking for? (The current word's \"search criteria\").\n2.  **"
+    },
+    {
+      "total_time_sec": 4.154797800001688,
+      "ttft_sec": 0.45806609999999637,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 61.85619911512795,
+      "response": "<|channel>thought\n<channel|>To understand the Transformer architecture, one must view **Attention** as a dynamic weighting system. It allows the model to decide which parts of an input sequence are relevant to the current word being processed, regardless of how far apart they are in the sentence.\n\n---\n\n### 1. The Concept: Self-Attention\nIn traditional RNNs, words are processed sequentially (left to right), meaning the \"memory\" of the first word fades by the time the model reaches the tenth. \n\n**Self-attention** breaks this bottleneck. It allows every token in a sequence to \"look at\" every other token simultaneously. For example, in the sentence *\"The animal didn't cross the street because it was too tired,\"* self-attention allows the model to associate the word **\"it\"** strongly with **\"animal\"** rather than \"street.\"\n\n### 2. The Mathematical Mechanism: Query, Key, and Value\nTo achieve this, each token is transformed into three distinct vectors using learned weight matrices ($W^Q, W^K, W^V$):\n\n1.  **Query ($Q$):** What am I looking for? (The current word's \"search criteria\").\n2.  **"
+    }
+  ],
+  "timestamp": "2026-06-17T11:05:27.846111Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}

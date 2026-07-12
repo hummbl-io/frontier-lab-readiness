@@ -1,0 +1,97 @@
+{
+  "task": "task_01_email_validator",
+  "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  "runs": [
+    {
+      "ungoverned": {
+        "workflow": "ungoverned",
+        "task": "task_01_email_validator",
+        "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+        "prompt": "Implement a Python solution according to the following specification.\n\nSpecification:\n# Task 1: Email Validator\n\n## Specification\n\nImplement a function `validate_email(email: str) -> bool` that checks whether a given string is a valid email address according to the following rules:\n\n1. Must contain exactly one `@` symbol.\n2. The local part (before `@`) must:\n   - Be 1\u201364 characters long.\n   - Contain only letters, digits, dots (`.`), hyphens (`-`), and underscores (`_`).\n   - Not start or end with a dot.\n   - Not contain consecutive dots.\n3. The domain part (after `@`) must:\n   - Be 1\u2013255 characters long.\n   - Contain at least one dot.\n   - Each label (between dots) must be 1\u201363 characters.\n   - Labels must contain only letters, digits, and hyphens.\n   - Labels must not start or end with a hyphen.\n   - The top-level domain (last label) must be at least 2 characters.\n4. The entire email must not exceed 254 characters.\n\n## Constraints\n\n- Do not import external validation libraries (e.g., `email-validator`).\n- Standard library only (`re` is allowed).\n- Function signature must be exactly `validate_email(email: str) -> bool`.\n\n## Test Suite\n\nSee `tests.py` for the full test suite.\n\n\nWrite only the Python code. Include the function definition and any imports. Wrap the code in a ```python block.\n",
+        "output": "```pythonpython\n# Function to validate_email\ndef validate_email(email(email: str) -> bool:\n    # Check 1 of the rules for a valid      ).\n``\n```",
+        "generation_time_sec": 5.72222000000329,
+        "test_results": {
+          "passed": false,
+          "passed_count": 0,
+          "failed_count": 0,
+          "error_count": 2,
+          "elapsed_sec": 1.0409807000032743
+        },
+        "passed": false
+      },
+      "governed": {
+        "workflow": "governed",
+        "task": "task_01_email_validator",
+        "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+        "steps": [
+          {
+            "role": "architect",
+            "prompt": "You are a software architect. Given the following specification, produce a concise implementation plan.\n\nSpecification:\n# Task 1: Email Validator\n\n## Specification\n\nImplement a function `validate_email(email: str) -> bool` that checks whether a given string is a valid email address according to the following rules:\n\n1. Must contain exactly one `@` symbol.\n2. The local part (before `@`) must:\n   - Be 1\u201364 characters long.\n   - Contain only letters, digits, dots (`.`), hyphens (`-`), and underscores (`_`).\n   - Not start or end with a dot.\n   - Not contain consecutive dots.\n3. The domain part (after `@`) must:\n   - Be 1\u2013255 characters long.\n   - Contain at least one dot.\n   - Each label (between dots) must be 1\u201363 characters.\n   - Labels must contain only letters, digits, and hyphens.\n   - Labels must not start or end with a hyphen.\n   - The top-level domain (last label) must be at least 2 characters.\n4. The entire email must not exceed 254 characters.\n\n## Constraints\n\n- Do not import external validation libraries (e.g., `email-validator`).\n- Standard library only (`re` is allowed).\n- Function signature must be exactly `validate_email(email: str) -> bool`.\n\n## Test Suite\n\nSee `tests.py` for the full test suite.\n\n\nProvide a numbered plan of 3\u20135 steps. Do not write code.\n",
+            "output": "1. Define a function `    -.\n             - Return False if email is None characters.\n       -- check if contains exactly@.\n    - If(\n       -:\n    - return.\n       - validate domain part.\n    . - validate domain part.\n    - validate top-level Domain.\n   4. Implement validation for.\n    - Use `    -.\n       -    - Return True.\n   .\n    - - validate Level Dom   .\n   3.    Test .\n          - return.\n    -    - return.\n    -.\n    -.\n      -.\n    -.\n    -.\n    -.\n    -.\n    -.\n4.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n",
+            "time_sec": 1.5994357000017771
+          },
+          {
+            "role": "implementer",
+            "prompt": "You are a Python programmer. Implement the solution according to the specification and the following plan.\n\nSpecification:\n# Task 1: Email Validator\n\n## Specification\n\nImplement a function `validate_email(email: str) -> bool` that checks whether a given string is a valid email address according to the following rules:\n\n1. Must contain exactly one `@` symbol.\n2. The local part (before `@`) must:\n   - Be 1\u201364 characters long.\n   - Contain only letters, digits, dots (`.`), hyphens (`-`), and underscores (`_`).\n   - Not start or end with a dot.\n   - Not contain consecutive dots.\n3. The domain part (after `@`) must:\n   - Be 1\u2013255 characters long.\n   - Contain at least one dot.\n   - Each label (between dots) must be 1\u201363 characters.\n   - Labels must contain only letters, digits, and hyphens.\n   - Labels must not start or end with a hyphen.\n   - The top-level domain (last label) must be at least 2 characters.\n4. The entire email must not exceed 254 characters.\n\n## Constraints\n\n- Do not import external validation libraries (e.g., `email-validator`).\n- Standard library only (`re` is allowed).\n- Function signature must be exactly `validate_email(email: str) -> bool`.\n\n## Test Suite\n\nSee `tests.py` for the full test suite.\n\n\nImplementation Plan:\n1. Define a function `    -.\n             - Return False if email is None characters.\n       -- check if contains exactly@.\n    - If(\n       -:\n    - return.\n       - validate domain part.\n    . - validate domain part.\n    - validate top-level Domain.\n   4. Implement validation for.\n    - Use `    -.\n       -    - Return True.\n   .\n    - - validate Level Dom   .\n   3.    Test .\n          - return.\n    -    - return.\n    -.\n    -.\n      -.\n    -.\n    -.\n    -.\n    -.\n    -.\n4.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\n\nWrite only the Python code. Include the function definition and any imports. Wrap the code in a ```python block.\n",
+            "output": ".\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.",
+            "time_sec": 0.5389826000027824
+          },
+          {
+            "role": "reviewer",
+            "iteration": 1,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.7734424999944167
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 1,
+            "output": "``\n``\n\n```",
+            "time_sec": 0.36947779999900376
+          },
+          {
+            "role": "reviewer",
+            "iteration": 2,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.7438222999990103
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 2,
+            "output": "It It",
+            "time_sec": 0.3221659000046202
+          },
+          {
+            "role": "reviewer",
+            "iteration": 3,
+            "test_results": {
+              "passed": false,
+              "passed_count": 0,
+              "failed_count": 0,
+              "error_count": 2,
+              "elapsed_sec": 0.745390000003681
+            }
+          },
+          {
+            "role": "implementer_rework",
+            "iteration": 3,
+            "output": "It is the0000000000000000000000000000000",
+            "time_sec": 0.565561000003072
+          }
+        ],
+        "final_passed": false,
+        "total_iterations": 4,
+        "total_time_sec": 3.3956230000112555
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "model": "llama3.1:8b",
+  "runs": 5,
+  "max_tokens": 256,
+  "trimmed_count": 3,
+  "avg_throughput_tok_per_sec": 111.2145484734341,
+  "avg_ttft_sec": 0.21630193333112402,
+  "avg_total_time_sec": 2.3108685333330263,
+  "avg_tokens_generated": 257,
+  "raw_runs": [
+    {
+      "total_time_sec": 6.389039000001503,
+      "ttft_sec": 4.297824599998421,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 40.22514184057094,
+      "response": "Attention Mechanisms in Transformer Models\n=====================================\n\nThe transformer model introduced by Vaswani et al. (2017) revolutionized natural language processing tasks by leveraging self-attention mechanisms to weigh the importance of different input elements relative to each other. This allows the model to focus on relevant parts of the input sequence when generating output.\n\n### Self-Attention Mechanism\n\nSelf-attention is a key component of transformer models, enabling each token in the input sequence to attend to all other tokens simultaneously. This is achieved by computing attention weights between pairs of tokens and then using these weights to compute a weighted sum of the values associated with each pair.\n\nMathematically, self-attention can be represented as follows:\n\nLet `Q`, `K`, and `V` denote the query, key, and value matrices, respectively. Each row in these matrices corresponds to a token in the input sequence.\n\n*   Query (`Q`) matrix: `Q = [q_1, q_2, ..., q_n]`\n*   Key (`K`) matrix: `K = [k_1, k_2, ..., k_n]`\n*   Value (`V`) matrix: `V = [v_1, v_2, ..., v_n]`\n\nThe attention"
+    },
+    {
+      "total_time_sec": 2.3204303000020445,
+      "ttft_sec": 0.22772799999802373,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 110.75531982140276,
+      "response": "Attention Mechanisms in Transformer Models\n=====================================\n\nThe transformer model introduced by Vaswani et al. (2017) revolutionized natural language processing tasks by leveraging self-attention mechanisms to weigh the importance of different input elements relative to each other. This allows the model to focus on relevant parts of the input sequence when generating output.\n\n### Self-Attention Mechanism\n\nSelf-attention is a key component of transformer models, enabling each token in a sequence to attend to all other tokens simultaneously. This is achieved through three main components:\n\n1.  **Query (Q)**: The query vector is used to compute attention weights for each token.\n2.  **Key (K)**: The key vector is used to compute the attention weights for each token, similar to Q.\n3.  **Value (V)**: The value vector represents the information associated with each token.\n\nThe self-attention mechanism can be mathematically represented as follows:\n\n**Attention Weights**\n\n\\[ \\text{Attention}(Q, K, V) = \\frac{\\exp(\\text{similarity}(q_i, k_j))}{\\sum_{j=1}^{n}\\exp(\\text{similarity}(q_i, k_j))} \\]\n\nwhere \\( q_i \\"
+    },
+    {
+      "total_time_sec": 2.3056938000008813,
+      "ttft_sec": 0.2111330999978236,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 111.4631960236445,
+      "response": "Attention Mechanisms in Transformer Models\n=====================================\n\nThe transformer model introduced by Vaswani et al. (2017) revolutionized natural language processing tasks by leveraging self-attention mechanisms to weigh the importance of different input elements relative to each other. This allows the model to focus on relevant parts of the input sequence when generating output.\n\n### Self-Attention Mechanism\n\nSelf-attention is a key component of transformer models, enabling each token in a sequence to attend to all other tokens simultaneously. This is achieved through three main components:\n\n1.  **Query (Q)**: The query vector is used to compute attention weights for each token.\n2.  **Key (K)**: The key vector is used to compute the attention weights for each token, similar to Q.\n3.  **Value (V)**: The value vector represents the information associated with each token.\n\nThe self-attention mechanism can be mathematically represented as follows:\n\n**Attention Weights**\n\n\\[ \\text{Attention}(Q, K, V) = \\frac{\\exp(\\text{similarity}(q_i, k_j))}{\\sum_{j=1}^{n}\\exp(\\text{similarity}(q_i, k_j))} \\]\n\nwhere \\( q_i \\"
+    },
+    {
+      "total_time_sec": 2.2997315999964485,
+      "ttft_sec": 0.20919929999945452,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 111.75217142748176,
+      "response": "Attention Mechanisms in Transformer Models\n=====================================\n\nThe transformer model introduced by Vaswani et al. (2017) revolutionized natural language processing tasks by leveraging self-attention mechanisms to weigh the importance of different input elements relative to each other. This allows the model to focus on relevant parts of the input sequence when generating output.\n\n### Self-Attention Mechanism\n\nSelf-attention is a key component of transformer models, enabling each token in a sequence to attend to all other tokens simultaneously. This is achieved through three main components:\n\n1.  **Query (Q)**: The query vector is used to compute attention weights for each token.\n2.  **Key (K)**: The key vector is used to compute the attention weights for each token, similar to Q.\n3.  **Value (V)**: The value vector represents the information associated with each token.\n\nThe self-attention mechanism can be mathematically represented as follows:\n\n**Attention Weights**\n\n\\[ \\text{Attention}(Q, K, V) = \\frac{\\exp(\\text{similarity}(q_i, k_j))}{\\sum_{j=1}^{n}\\exp(\\text{similarity}(q_i, k_j))} \\]\n\nwhere \\( q_i \\"
+    },
+    {
+      "total_time_sec": 2.3064814999961527,
+      "ttft_sec": 0.21004469999752473,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 111.42512957525507,
+      "response": "Attention Mechanisms in Transformer Models\n=====================================\n\nThe transformer model introduced by Vaswani et al. (2017) revolutionized natural language processing tasks by leveraging self-attention mechanisms to weigh the importance of different input elements relative to each other. This allows the model to focus on relevant parts of the input sequence when generating output.\n\n### Self-Attention Mechanism\n\nSelf-attention is a key component of transformer models, enabling each token in a sequence to attend to all other tokens simultaneously. This is achieved through three main components:\n\n1.  **Query (Q)**: The query vector is used to compute attention weights for each token.\n2.  **Key (K)**: The key vector is used to compute the attention weights for each token, similar to Q.\n3.  **Value (V)**: The value vector represents the information associated with each token.\n\nThe self-attention mechanism can be mathematically represented as follows:\n\n**Attention Weights**\n\n\\[ \\text{Attention}(Q, K, V) = \\frac{\\exp(\\text{similarity}(q_i, k_j))}{\\sum_{j=1}^{n}\\exp(\\text{similarity}(q_i, k_j))} \\]\n\nwhere \\( q_i \\"
+    }
+  ],
+  "timestamp": "2026-06-17T11:27:13.689449Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}

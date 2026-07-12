@@ -1,0 +1,23 @@
+{
+  "n_params": 627905,
+  "train_tokens": 2007040,
+  "best_val_loss": 2.385990571975708,
+  "elapsed_sec": 83.59189772605896,
+  "history": [
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train_loss": 2.3649306297302246,
+      "val_loss": 2.385990571975708
+    }
+  ],
+  "config": {
+    "embed_dim": 128,
+    "num_layers": 3,
+    "num_heads": 4,
+    "mlp_dim": 512,
+    "vocab_size": 65,
+    "max_len": 128
+  },
+  "vocab_size": 65
+}

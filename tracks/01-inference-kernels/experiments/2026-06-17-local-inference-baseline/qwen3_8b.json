@@ -1,0 +1,50 @@
+{
+  "model": "qwen3:8b",
+  "runs": 5,
+  "max_tokens": 256,
+  "trimmed_count": 3,
+  "avg_throughput_tok_per_sec": 109.04722672873051,
+  "avg_ttft_sec": 0.17626190000252487,
+  "avg_total_time_sec": 2.3567820000001425,
+  "avg_tokens_generated": 257,
+  "raw_runs": [
+    {
+      "total_time_sec": 6.296345700000529,
+      "ttft_sec": 4.107747300004121,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 40.817326786865976,
+      "response": ""
+    },
+    {
+      "total_time_sec": 2.3547311000002082,
+      "ttft_sec": 0.1768355000021984,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 109.14197379054333,
+      "response": ""
+    },
+    {
+      "total_time_sec": 2.346916599999531,
+      "ttft_sec": 0.1804709999996703,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 109.50538250914043,
+      "response": ""
+    },
+    {
+      "total_time_sec": 2.3540120999969076,
+      "ttft_sec": 0.1754889000003459,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 109.17530967675893,
+      "response": ""
+    },
+    {
+      "total_time_sec": 2.361602800003311,
+      "ttft_sec": 0.17646130000503035,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 108.82439671888925,
+      "response": ""
+    }
+  ],
+  "timestamp": "2026-06-17T11:26:51.301227Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}

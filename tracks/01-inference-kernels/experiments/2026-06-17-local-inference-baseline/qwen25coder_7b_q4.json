@@ -1,0 +1,50 @@
+{
+  "model": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  "runs": 5,
+  "max_tokens": 256,
+  "trimmed_count": 3,
+  "avg_throughput_tok_per_sec": 114.92039354763409,
+  "avg_ttft_sec": 0.18840850000075685,
+  "avg_total_time_sec": 2.236358600001646,
+  "avg_tokens_generated": 257,
+  "raw_runs": [
+    {
+      "total_time_sec": 2.482681200002844,
+      "ttft_sec": 0.3480868000042392,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 103.51711689753223,
+      "response": "Attention mechanisms are a key component to understanding how transformer models architectures like as foundational for tasks such natural language processing (NLP). They allow the model to weigh the importance between different elements in an input sequence, to make predictions or generate output. This attention mechanisms is particularly each token to attend to all other tokens in the sequence, context modeling and generating extraction.\n\n### Self- Attention\n\nSelf- attention allows a token to attend to all in the same same sequence. For example, if you have a sentence \"The cat sat on the mat,\" theeach word can attend to every other other words to understand the context. for example,- \"the\" can attend to \"cat\", \"cat\", and\", \"cat\" can attend to \"the\", \"on\", \" mathmat\". and to understand the relationship between these words.\n\n### Query-Key-Value Mechan\n\nThe key-key-value mechanism is a each model to value to be computed. The query is represents tokens, the key to compute the similarity, and theFor have-value mechanism works as by computing:\n\n1. Computeemematically of be computed as follows:\n   \\[\nQ Q0 = W Q_0 K K_0 + b_0\n\\]\nwhere \\( Q_i \\) isthe query for"
+    },
+    {
+      "total_time_sec": 2.2464357999997446,
+      "ttft_sec": 0.1823383000009926,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 114.40344745219481,
+      "response": "Attention mechanisms are a key component to understanding how transformer models architectures like as foundational for tasks such natural language processing (NLP). They allow the model to weigh the importance between different elements in an input sequence, to make predictions or generate output. This attention mechanisms is particularly each token to attend to all other tokens in the sequence, context modeling and generating extraction.\n\n### Self- Attention\n\nSelf- attention allows a token to attend to all in the same same sequence. For example, if you have a sentence \"The cat sat on the mat,\" theeach word can attend to every other other words to understand the context. for example,- \"the\" can attend to \"cat\", \"cat\", and\", \"cat\" can attend to \"the\", \"on\", \" mathmat\". and to understand the relationship between these words.\n\n### Query-Key-Value Mechan\n\nThe key-key-value mechanism is a each model to value to be computed. The query is represents tokens, the key to compute the similarity, and theFor have-value mechanism works as by computing:\n\n1. Computeemematically of be computed as follows:\n   \\[\nQ Q0 = W Q_0 K K_0 + b_0\n\\]\nwhere \\( Q_i \\) isthe query for"
+    },
+    {
+      "total_time_sec": 2.227124500001082,
+      "ttft_sec": 0.18541689999983646,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 115.39543478592019,
+      "response": "Attention mechanisms are a key component to understanding how transformer models architectures like as foundational for tasks such natural language processing (NLP). They allow the model to weigh the importance between different elements in an input sequence, to make predictions or generate output. This attention mechanisms is particularly each token to attend to all other tokens in the sequence, context modeling and generating extraction.\n\n### Self- Attention\n\nSelf- attention allows a token to attend to all in the same same sequence. For example, if you have a sentence \"The cat sat on the mat,\" theeach word can attend to every other other words to understand the context. for example,- \"the\" can attend to \"cat\", \"cat\", and\", \"cat\" can attend to \"the\", \"on\", \" mathmat\". and to understand the relationship between these words.\n\n### Query-Key-Value Mechan\n\nThe key-key-value mechanism is a each model to value to be computed. The query is represents tokens, the key to compute the similarity, and theFor have-value mechanism works as by computing:\n\n1. Computeemematically of be computed as follows:\n   \\[\nQ Q0 = W Q_0 K K_0 + b_0\n\\]\nwhere \\( Q_i \\) isthe query for"
+    },
+    {
+      "total_time_sec": 2.2204555999996956,
+      "ttft_sec": 0.178906500004814,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 115.74201258518083,
+      "response": "Attention mechanisms are a key component to understanding how transformer models architectures like as foundational for tasks such natural language processing (NLP). They allow the model to weigh the importance between different elements in an input sequence, to make predictions or generate output. This attention mechanisms is particularly each token to attend to all other tokens in the sequence, context modeling and generating extraction.\n\n### Self- Attention\n\nSelf- attention allows a token to attend to all in the same same sequence. For example, if you have a sentence \"The cat sat on the mat,\" theeach word can attend to every other other words to understand the context. for example,- \"the\" can attend to \"cat\", \"cat\", and\", \"cat\" can attend to \"the\", \"on\", \" mathmat\". and to understand the relationship between these words.\n\n### Query-Key-Value Mechan\n\nThe key-key-value mechanism is a each model to value to be computed. The query is represents tokens, the key to compute the similarity, and theFor have-value mechanism works as by computing:\n\n1. Computeemematically of be computed as follows:\n   \\[\nQ Q0 = W Q_0 K K_0 + b_0\n\\]\nwhere \\( Q_i \\) isthe query for"
+    },
+    {
+      "total_time_sec": 2.2355155000041123,
+      "ttft_sec": 0.1974703000014415,
+      "tokens_generated": 257,
+      "throughput_tok_per_sec": 114.96229840478728,
+      "response": "Attention mechanisms are a key component to understanding how transformer models architectures like as foundational for tasks such natural language processing (NLP). They allow the model to weigh the importance between different elements in an input sequence, to make predictions or generate output. This attention mechanisms is particularly each token to attend to all other tokens in the sequence, context modeling and generating extraction.\n\n### Self- Attention\n\nSelf- attention allows a token to attend to all in the same same sequence. For example, if you have a sentence \"The cat sat on the mat,\" theeach word can attend to every other other words to understand the context. for example,- \"the\" can attend to \"cat\", \"cat\", and\", \"cat\" can attend to \"the\", \"on\", \" mathmat\". and to understand the relationship between these words.\n\n### Query-Key-Value Mechan\n\nThe key-key-value mechanism is a each model to value to be computed. The query is represents tokens, the key to compute the similarity, and theFor have-value mechanism works as by computing:\n\n1. Computeemematically of be computed as follows:\n   \\[\nQ Q0 = W Q_0 K K_0 + b_0\n\\]\nwhere \\( Q_i \\) isthe query for"
+    }
+  ],
+  "timestamp": "2026-06-17T11:04:15.856346Z",
+  "ollama_host": "http://localhost:11434",
+  "prompt_length_chars": 387
+}
