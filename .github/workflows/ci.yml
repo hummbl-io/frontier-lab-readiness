@@ -44,7 +44,6 @@ jobs:
   # Python tests (only if Python files exist)
   python-tests:
     runs-on: ubuntu-latest
-    if: hashFiles('**/*.py') != ''
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -61,7 +60,6 @@ jobs:
   # Node tests (only if JS/TS files exist)
   node-tests:
     runs-on: ubuntu-latest
-    if: hashFiles('**/package.json') != ''
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
