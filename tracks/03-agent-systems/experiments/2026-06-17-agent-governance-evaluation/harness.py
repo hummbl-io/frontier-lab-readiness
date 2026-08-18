@@ -44,7 +44,12 @@ def ollama_generate(model: str, prompt: str, max_tokens: int = 1024, temperature
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"}, method="POST")
     with urllib.request.urlopen(req) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
+        raw = resp.read().decode("utf-8")
+        try:
+            result = json.loads(raw)
+        except json.JSONDecodeError:
+            print(f"ERROR: Ollama returned non-JSON response: {raw[:200]}")
+            return ""
         msg = result.get("message", {})
         content = msg.get("content", "")
         if not content:
