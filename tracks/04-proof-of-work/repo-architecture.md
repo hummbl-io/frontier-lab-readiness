@@ -331,8 +331,8 @@ dependencies = [
 dev = ["pytest>=8.0", "ruff>=0.4", "mypy>=1.8"]
 
 [project.urls]
-Homepage = "https://github.com/hummbl-dev/local-inference-bench"
-Issues = "https://github.com/hummbl-dev/local-inference-bench/issues"
+Homepage = "https://github.com/hummbl-io/local-inference-bench"
+Issues = "https://github.com/hummbl-io/local-inference-bench/issues"
 ```
 
 ### CI Template

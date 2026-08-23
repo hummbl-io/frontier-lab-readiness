@@ -16,7 +16,7 @@ Our publishing strategy emphasizes **systems depth with reproducible artifacts**
 
 ## Tier 1: Code-First Surfaces (Highest Signal)
 
-### 1. GitHub Organization: `hummbl-dev` → `frontier-lab-readiness`
+### 1. GitHub Organization: `hummbl-io` → `frontier-lab-readiness`
 
 **Current state:** Private repo on Gitea (Anvil).  
 **Action:** Mirror to GitHub public repo.
