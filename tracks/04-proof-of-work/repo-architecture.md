@@ -395,7 +395,7 @@ clean:
 | `tracks/02-scaling-laws/reconstructions/2026-06-17-scaling-law-reconstruction/analyze_scaling.py` | `tiny-jax-transformer/` | Extract |
 | `decisions/ADR-0001-frontier-readiness-scope.md` | `frontier-lab-readiness/decisions/` | Keep in meta-repo |
 | `sources/` | `frontier-lab-readiness/sources/` | Keep in meta-repo |
-| `ROADMAP.md` | `frontier-lab-readiness/` | Keep in meta-repo |
+| `docs/architecture/ROADMAP.md` | `frontier-lab-readiness/` | Keep in meta-repo |
 
 ---
 

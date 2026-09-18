@@ -92,7 +92,7 @@ Every track artifact must satisfy:
 
 ## Quick Start
 
-1. Read [`ROADMAP.md`](ROADMAP.md) for the phased plan.
+1. Read [`docs/architecture/ROADMAP.md`](docs/architecture/ROADMAP.md) for the phased plan.
 2. Read [`decisions/ADR-0001-frontier-readiness-scope.md`](decisions/ADR-0001-frontier-readiness-scope.md) for governance constraints.
 3. Pick a track and open its `README.md`.
 

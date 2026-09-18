@@ -70,5 +70,5 @@ Before any file in this repo is shared externally, verify:
 ## Related
 
 - `README.md` — project purpose and proof standards
-- `ROADMAP.md` — phased execution plan
+- `docs/architecture/ROADMAP.md` — phased execution plan
 - `sources/vlad-feinberg-frontier-lab.md` — primary strategic input
