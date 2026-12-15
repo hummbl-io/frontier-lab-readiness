@@ -1,7 +1,7 @@
 # Repo Architecture — Public Proof-of-Work Infrastructure
 
-**Status:** Design  
-**Date:** 2026-06-17  
+**Status:** Design
+**Date:** 2026-06-17
 **Goal:** Transform experiments into externally legible, maintainable open-source repos.
 
 ---

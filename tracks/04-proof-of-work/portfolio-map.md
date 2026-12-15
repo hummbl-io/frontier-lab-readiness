@@ -1,6 +1,6 @@
 # Portfolio Map: Reuben's Assets → Frontier-Lab-Readable Categories
 
-**Date:** 2026-06-17  
+**Date:** 2026-06-17
 **Status:** Initial mapping; will be updated as experiments complete.
 
 ---

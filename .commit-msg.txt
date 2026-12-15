@@ -1,0 +1,4 @@
+docs: trailing-whitespace and final-newline cleanup (agents#2712)
+
+Mechanical Markdown hygiene pass: strip trailing whitespace and ensure a
+single final newline across 15 files. No content changes.

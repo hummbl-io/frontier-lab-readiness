@@ -1,10 +1,10 @@
 # Local Inference Baseline Report
 
-**Experiment:** Exp-001 — Local Inference Baseline  
-**Date:** 2026-06-17  
-**Hardware:** Anvil — Windows 11, RTX 3080 Ti (12 GB VRAM), 270W power cap  
-**Software:** Ollama 0.30.8, NVIDIA Driver 595.79, CUDA 13.2  
-**Agent:** devin  
+**Experiment:** Exp-001 — Local Inference Baseline
+**Date:** 2026-06-17
+**Hardware:** Anvil — Windows 11, RTX 3080 Ti (12 GB VRAM), 270W power cap
+**Software:** Ollama 0.30.8, NVIDIA Driver 595.79, CUDA 13.2
+**Agent:** devin
 **Status:** Complete (5 of 5 target models benchmarked on Anvil; Nodezero cross-hardware pending)
 
 ---

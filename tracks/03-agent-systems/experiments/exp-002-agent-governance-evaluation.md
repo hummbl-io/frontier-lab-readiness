@@ -1,9 +1,9 @@
 # Experiment 2: Whether Agent Governance Evaluation
 
-**Track:** 03 — Agent Systems  
-**Phase:** Phase 1  
-**Status:** Spec (not yet implemented)  
-**Agent:** TBD  
+**Track:** 03 — Agent Systems
+**Phase:** Phase 1
+**Status:** Spec (not yet implemented)
+**Agent:** TBD
 **Date:** 2026-06-17
 
 ---

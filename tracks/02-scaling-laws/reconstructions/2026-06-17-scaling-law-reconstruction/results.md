@@ -1,11 +1,11 @@
 # Scaling-Law Reconstruction Report
 
-**Experiment:** Exp-003 — Scaling-Law Reconstruction  
-**Date:** 2026-06-17  
-**Hardware:** Anvil — Windows 11, AMD Ryzen 7 5800X (CPU), 32 GB RAM  
-**Software:** JAX 0.4.21, Flax 0.8.4, Optax 0.2.2, NumPy 1.26.4, SciPy 1.11.4  
-**Dataset:** TinyShakespeare (1,115,394 characters, 65 unique)  
-**Agent:** devin  
+**Experiment:** Exp-003 — Scaling-Law Reconstruction
+**Date:** 2026-06-17
+**Hardware:** Anvil — Windows 11, AMD Ryzen 7 5800X (CPU), 32 GB RAM
+**Software:** JAX 0.4.21, Flax 0.8.4, Optax 0.2.2, NumPy 1.26.4, SciPy 1.11.4
+**Dataset:** TinyShakespeare (1,115,394 characters, 65 unique)
+**Agent:** devin
 **Status:** Complete
 
 ---
