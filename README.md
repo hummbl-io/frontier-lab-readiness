@@ -100,4 +100,4 @@ Every track artifact must satisfy:
 
 ## License
 
-TBD — pending operator decision. Default assumption: private repo until explicitly released.
+TBD — license not yet selected. This repository is public on GitHub (`hummbl-io` org); all content is intended to be public-safe per the constraints above.
