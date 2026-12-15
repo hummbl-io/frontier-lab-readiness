@@ -100,4 +100,4 @@ Every track artifact must satisfy:
 
 ## License
 
-TBD — license not yet selected. This repository is public on GitHub (`hummbl-io` org); all content is intended to be public-safe per the constraints above.
+Apache License 2.0 — see [LICENSE](LICENSE). (License selection finalized per SF-034 public-repo default.)
