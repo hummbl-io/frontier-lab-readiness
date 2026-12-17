@@ -100,4 +100,4 @@ Every track artifact must satisfy:
 
 ## License
 
-TBD — pending operator decision. Default assumption: private repo until explicitly released.
+Apache-2.0. See [LICENSE](LICENSE).
