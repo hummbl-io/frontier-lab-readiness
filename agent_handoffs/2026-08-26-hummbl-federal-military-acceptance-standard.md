@@ -2,8 +2,8 @@
 
 ## FEDERAL / MILITARY ACCEPTANCE STANDARD
 
-**Status:** Standing architecture and evidence constraint
-**Priority:** Highest
+**Status:** Standing architecture and evidence constraint\
+**Priority:** Highest\
 **Applies to:** HUMMBL software, protocols, governance, runtime, infrastructure, research artifacts, field systems, documentation, claims, and public technical surfaces
 
 ---
@@ -76,10 +76,10 @@ Use exact claim language.
 
 Prefer:
 
-**DESIGNED TOWARD**
-**MAPPED AGAINST**
-**TESTED AGAINST**
-**CANDIDATE**
+**DESIGNED TOWARD**\
+**MAPPED AGAINST**\
+**TESTED AGAINST**\
+**CANDIDATE**\
 **EVIDENCE AVAILABLE**
 
 over unsupported claims of compliance or certification.
@@ -217,9 +217,9 @@ Maintain explicit epistemic states.
 
 Suggested minimum:
 
-**OBSERVED** — directly evidenced
-**INFERRED** — derived from evidence
-**CLAIMED** — asserted but not independently established
+**OBSERVED** — directly evidenced\
+**INFERRED** — derived from evidence\
+**CLAIMED** — asserted but not independently established\
 **UNKNOWN** — insufficient evidence
 
 Do not collapse these categories.

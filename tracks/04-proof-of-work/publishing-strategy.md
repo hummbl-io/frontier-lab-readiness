@@ -1,7 +1,7 @@
 # Publishing Strategy — Frontier Lab Readiness
 
-**Status:** Draft
-**Date:** 2026-06-17
+**Status:** Draft\
+**Date:** 2026-06-17\
 **Goal:** Maximize external legibility of proof-of-work across all appropriate surfaces.
 
 ---
@@ -18,7 +18,7 @@ Our publishing strategy emphasizes **systems depth with reproducible artifacts**
 
 ### 1. GitHub Organization: `hummbl-io` → `frontier-lab-readiness`
 
-**Current state:** Private repo on Gitea (Anvil).
+**Current state:** Private repo on Gitea (Anvil).\
 **Action:** Mirror to GitHub public repo.
 
 | Sub-repo | Contents | Status |
