@@ -100,4 +100,4 @@ Every track artifact must satisfy:
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE). (License selection finalized per SF-034 public-repo default.)
+Apache-2.0. See [LICENSE](LICENSE).
