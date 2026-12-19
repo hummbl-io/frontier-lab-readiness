@@ -1,9 +1,9 @@
 # Experiment 3: Scaling-Law Reconstruction
 
-**Track:** 02 — Scaling Laws
-**Phase:** Phase 1
-**Status:** Spec (not yet implemented)
-**Agent:** TBD
+**Track:** 02 — Scaling Laws\
+**Phase:** Phase 1\
+**Status:** Spec (not yet implemented)\
+**Agent:** TBD\
 **Date:** 2026-06-17
 
 ---

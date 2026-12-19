@@ -3,7 +3,7 @@
 **Status:** Adopted\
 **Date:** 2026-06-17\
 **Decider:** Reuben (operator) + agent (devin)\
-**Context:** Agent handoff ingestion of Vlad Feinberg / Peterman Pod frontier-lab career advice
+**Context:** Agent handoff ingestion of Vlad Feinberg / Peterman Pod frontier-lab career advice\
 
 ---
 
