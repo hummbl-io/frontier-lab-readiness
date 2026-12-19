@@ -1,9 +1,9 @@
 # ADR-0001: Frontier Readiness Scope and Privacy Constraints
 
-**Status:** Adopted  
-**Date:** 2026-06-17  
-**Decider:** Reuben (operator) + agent (devin)  
-**Context:** Agent handoff ingestion of Vlad Feinberg / Peterman Pod frontier-lab career advice  
+**Status:** Adopted\
+**Date:** 2026-06-17\
+**Decider:** Reuben (operator) + agent (devin)\
+**Context:** Agent handoff ingestion of Vlad Feinberg / Peterman Pod frontier-lab career advice\
 
 ---
 

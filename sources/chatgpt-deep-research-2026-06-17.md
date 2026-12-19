@@ -113,136 +113,136 @@ These are **candidate ledger entries**, not canon. I have kept them short and se
 
 ### Candidate claims
 
-**claim_id:** C01  
-**claim_text:** Frontier-lab pretraining work is not only about bigger models; practical serving constraints materially affect which models are worth training.  
-**source:** Vlad Feinberg, *Gemini Flash Pretraining* and Princeton talk slides citeturn9search1turn37view1  
-**source_type:** direct_written  
-**claim_family:** inference-aware scaling  
-**evidence_status:** direct  
-**confidence:** high  
-**why_it_matters:** This shifts the target skillset toward people who can reason jointly about model quality and serving cost.  
-**next_evidence_needed:** Direct text from *How to Land a Job at a Frontier Lab* and the episode transcript.  
+**claim_id:** C01\
+**claim_text:** Frontier-lab pretraining work is not only about bigger models; practical serving constraints materially affect which models are worth training.\
+**source:** Vlad Feinberg, *Gemini Flash Pretraining* and Princeton talk slides citeturn9search1turn37view1\
+**source_type:** direct_written\
+**claim_family:** inference-aware scaling\
+**evidence_status:** direct\
+**confidence:** high\
+**why_it_matters:** This shifts the target skillset toward people who can reason jointly about model quality and serving cost.\
+**next_evidence_needed:** Direct text from *How to Land a Job at a Frontier Lab* and the episode transcript.\
 **action_implication:** Build artifacts that show model-quality reasoning under latency and serving constraints.
 
-**claim_id:** C02  
-**claim_text:** Real-time use cases tend to push toward smaller models than training-only scaling heuristics would suggest.  
-**source:** Vlad Princeton talk slides; Sardana et al. 2024 citeturn37view1turn27academia35  
-**source_type:** direct_written  
-**claim_family:** inference-aware scaling  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** Supports prioritizing inference systems, latency math, and Pareto analysis.  
-**next_evidence_needed:** More current empirical deployment papers from labs.  
+**claim_id:** C02\
+**claim_text:** Real-time use cases tend to push toward smaller models than training-only scaling heuristics would suggest.\
+**source:** Vlad Princeton talk slides; Sardana et al. 2024 citeturn37view1turn27academia35\
+**source_type:** direct_written\
+**claim_family:** inference-aware scaling\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** Supports prioritizing inference systems, latency math, and Pareto analysis.\
+**next_evidence_needed:** More current empirical deployment papers from labs.\
 **action_implication:** Include napkin-latency models, KV-cache math, and throughput/latency tradeoff analyses in portfolio work.
 
-**claim_id:** C03  
-**claim_text:** Hardware-focused kernel work is a particularly hot loop for current frontier research.  
-**source:** Vlad Princeton talk slides citeturn37view1  
-**source_type:** direct_written  
-**claim_family:** kernels  
-**evidence_status:** direct  
-**confidence:** high  
-**why_it_matters:** This is unusually actionable for a public portfolio because kernel work is externally demonstrable.  
-**next_evidence_needed:** Episode transcript or blog confirmation if you want this in stronger canon form.  
+**claim_id:** C03\
+**claim_text:** Hardware-focused kernel work is a particularly hot loop for current frontier research.\
+**source:** Vlad Princeton talk slides citeturn37view1\
+**source_type:** direct_written\
+**claim_family:** kernels\
+**evidence_status:** direct\
+**confidence:** high\
+**why_it_matters:** This is unusually actionable for a public portfolio because kernel work is externally demonstrable.\
+**next_evidence_needed:** Episode transcript or blog confirmation if you want this in stronger canon form.\
 **action_implication:** Prioritize custom kernel, compiler, profiling, and serving benchmarks over generic LLM app demos.
 
-**claim_id:** C04  
-**claim_text:** Quantization and distillation are central levers for improving deployability while preserving quality.  
-**source:** Vlad slides and distillation post; GPTQ, SmoothQuant, AWQ citeturn37view1turn9search0turn28academia44turn29academia24turn29academia25  
-**source_type:** direct_written  
-**claim_family:** quantization_and_distillation  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** These are tractable public domains that also map directly to job postings.  
-**next_evidence_needed:** Role-specific examples from individual labs’ public repos or papers.  
+**claim_id:** C04\
+**claim_text:** Quantization and distillation are central levers for improving deployability while preserving quality.\
+**source:** Vlad slides and distillation post; GPTQ, SmoothQuant, AWQ citeturn37view1turn9search0turn28academia44turn29academia24turn29academia25\
+**source_type:** direct_written\
+**claim_family:** quantization_and_distillation\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** These are tractable public domains that also map directly to job postings.\
+**next_evidence_needed:** Role-specific examples from individual labs’ public repos or papers.\
 **action_implication:** Produce side-by-side benchmark suites on quantization or distillation under real serving constraints.
 
-**claim_id:** C05  
-**claim_text:** Data work, including multimodal and synthetic data, remains a major share of frontier pretraining effort.  
-**source:** Vlad Princeton slides citeturn37view1  
-**source_type:** direct_written  
-**claim_family:** pretraining_data  
-**evidence_status:** direct  
-**confidence:** medium  
-**why_it_matters:** Counters the myth that only flashy architecture work matters.  
-**next_evidence_needed:** Full text of Vlad’s hiring post and more recent technical sources on data pipelines.  
+**claim_id:** C05\
+**claim_text:** Data work, including multimodal and synthetic data, remains a major share of frontier pretraining effort.\
+**source:** Vlad Princeton slides citeturn37view1\
+**source_type:** direct_written\
+**claim_family:** pretraining_data\
+**evidence_status:** direct\
+**confidence:** medium\
+**why_it_matters:** Counters the myth that only flashy architecture work matters.\
+**next_evidence_needed:** Full text of Vlad’s hiring post and more recent technical sources on data pipelines.\
 **action_implication:** If pursuing pretraining-adjacent readiness, include data pipeline, filtering, or synthetic-data evaluation work.
 
-**claim_id:** C06  
-**claim_text:** Public frontier-lab roles increasingly reward people who can translate research ideas into scalable, efficient systems.  
-**source:** Google DeepMind Research Engineer; OpenAI TL, Research Inference; Mistral Research Engineer; Cohere Research Engineer citeturn14search1turn10search3turn18search1turn19search2  
-**source_type:** job_post  
-**claim_family:** research_engineering  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** Strongly validates “research engineering” as a real path, not a fallback.  
-**next_evidence_needed:** Hiring-manager commentary or official interview guides from labs.  
+**claim_id:** C06\
+**claim_text:** Public frontier-lab roles increasingly reward people who can translate research ideas into scalable, efficient systems.\
+**source:** Google DeepMind Research Engineer; OpenAI TL, Research Inference; Mistral Research Engineer; Cohere Research Engineer citeturn14search1turn10search3turn18search1turn19search2\
+**source_type:** job_post\
+**claim_family:** research_engineering\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** Strongly validates “research engineering” as a real path, not a fallback.\
+**next_evidence_needed:** Hiring-manager commentary or official interview guides from labs.\
 **action_implication:** Show end-to-end ownership: experiment design, implementation, evaluation, and systems deployment.
 
-**claim_id:** C07  
-**claim_text:** Open-source contributions to inference frameworks can be directly legible to frontier labs.  
-**source:** OpenAI AMD GPU Enablement role; xAI inference role; Mistral OSS ML Engineer role; NVIDIA LLM Performance role citeturn12search2turn15search1turn18search0turn17search5  
-**source_type:** job_post  
-**claim_family:** portfolio_signal  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** Supports a portfolio strategy centered on vLLM, SGLang, Triton, TensorRT-LLM, or kernel libraries.  
-**next_evidence_needed:** Interview postmortems or official hiring docs on OSS weighting.  
+**claim_id:** C07\
+**claim_text:** Open-source contributions to inference frameworks can be directly legible to frontier labs.\
+**source:** OpenAI AMD GPU Enablement role; xAI inference role; Mistral OSS ML Engineer role; NVIDIA LLM Performance role citeturn12search2turn15search1turn18search0turn17search5\
+**source_type:** job_post\
+**claim_family:** portfolio_signal\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** Supports a portfolio strategy centered on vLLM, SGLang, Triton, TensorRT-LLM, or kernel libraries.\
+**next_evidence_needed:** Interview postmortems or official hiring docs on OSS weighting.\
 **action_implication:** Contribute non-trivial PRs, benchmarks, docs, or kernels to public serving stacks.
 
-**claim_id:** C08  
-**claim_text:** KV-cache management is a first-class systems problem in modern LLM serving.  
-**source:** vLLM PagedAttention; SGLang; NVIDIA Edge-LLM role; xAI inference role citeturn24academia28turn23academia48turn17search4turn15search1  
-**source_type:** paper  
-**claim_family:** kv_cache  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** Excellent target for proving systems depth.  
-**next_evidence_needed:** Production case studies from more labs.  
+**claim_id:** C08\
+**claim_text:** KV-cache management is a first-class systems problem in modern LLM serving.\
+**source:** vLLM PagedAttention; SGLang; NVIDIA Edge-LLM role; xAI inference role citeturn24academia28turn23academia48turn17search4turn15search1\
+**source_type:** paper\
+**claim_family:** kv_cache\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** Excellent target for proving systems depth.\
+**next_evidence_needed:** Production case studies from more labs.\
 **action_implication:** Build or benchmark prefix caching, paged KV, eviction, or disaggregated-cache systems.
 
-**claim_id:** C09  
-**claim_text:** Agentic kernel optimization is moving from novelty to production and competition settings.  
-**source:** Meta KernelEvolve; MLSys FlashInfer contest; Humanity’s Last Hackathon; KForge citeturn33search1turn32search2turn32search1turn32academia52  
-**source_type:** docs  
-**claim_family:** agentic_kernel_optimization  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** Creates a new public proof-of-work lane for frontier-lab-readiness.  
-**next_evidence_needed:** More independent replications on public benchmarks.  
+**claim_id:** C09\
+**claim_text:** Agentic kernel optimization is moving from novelty to production and competition settings.\
+**source:** Meta KernelEvolve; MLSys FlashInfer contest; Humanity’s Last Hackathon; KForge citeturn33search1turn32search2turn32search1turn32academia52\
+**source_type:** docs\
+**claim_family:** agentic_kernel_optimization\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** Creates a new public proof-of-work lane for frontier-lab-readiness.\
+**next_evidence_needed:** More independent replications on public benchmarks.\
 **action_implication:** Publish agent loops that generate, benchmark, and validate kernels with strong oversight.
 
-**claim_id:** C10  
-**claim_text:** Evaluation harness quality matters as much as raw kernel speed because generated kernels can silently fail or overfit benchmark conditions.  
-**source:** Metal-Sci; Meta KernelEvolve framing citeturn32academia49turn33search1  
-**source_type:** benchmark  
-**claim_family:** evaluation_and_governance  
-**evidence_status:** inference  
-**confidence:** medium  
-**why_it_matters:** This is especially relevant to agent governance and trust in automated optimization.  
-**next_evidence_needed:** More production postmortems or benchmark analyses.  
+**claim_id:** C10\
+**claim_text:** Evaluation harness quality matters as much as raw kernel speed because generated kernels can silently fail or overfit benchmark conditions.\
+**source:** Metal-Sci; Meta KernelEvolve framing citeturn32academia49turn33search1\
+**source_type:** benchmark\
+**claim_family:** evaluation_and_governance\
+**evidence_status:** inference\
+**confidence:** medium\
+**why_it_matters:** This is especially relevant to agent governance and trust in automated optimization.\
+**next_evidence_needed:** More production postmortems or benchmark analyses.\
 **action_implication:** Treat held-out validation, numerical checks, and stability tests as part of the artifact.
 
-**claim_id:** C11  
-**claim_text:** MoE systems introduce distinct training and serving optimization problems that justify separate expertise.  
-**source:** Unified Scaling Laws for Routed Language Models; MegaBlocks; MegaScale-Infer; NVIDIA Edge-LLM role citeturn38academia36turn30academia48turn30academia49turn17search4  
-**source_type:** paper  
-**claim_family:** moe  
-**evidence_status:** corroborated  
-**confidence:** high  
-**why_it_matters:** MoE fluency is a differentiated systems signal, especially as routed models proliferate.  
-**next_evidence_needed:** More public reports from labs on MoE inference deployment.  
+**claim_id:** C11\
+**claim_text:** MoE systems introduce distinct training and serving optimization problems that justify separate expertise.\
+**source:** Unified Scaling Laws for Routed Language Models; MegaBlocks; MegaScale-Infer; NVIDIA Edge-LLM role citeturn38academia36turn30academia48turn30academia49turn17search4\
+**source_type:** paper\
+**claim_family:** moe\
+**evidence_status:** corroborated\
+**confidence:** high\
+**why_it_matters:** MoE fluency is a differentiated systems signal, especially as routed models proliferate.\
+**next_evidence_needed:** More public reports from labs on MoE inference deployment.\
 **action_implication:** Build MoE-focused benchmarks or writeups on expert routing, expert parallelism, and serving economics.
 
-**claim_id:** C12  
-**claim_text:** It is risky to infer that frontier-lab-readiness requires a PhD or heavy publications for all technical roles.  
-**source:** Public job postings emphasize systems, engineering, open-source, and practical large-scale ML experience; Google DeepMind RE and OpenAI/Anthropic/xAI roles do not uniformly require a PhD. citeturn14search1turn10search3turn11search0turn12search2turn15search1  
-**source_type:** job_post  
-**claim_family:** career_strategy  
-**evidence_status:** contextualized  
-**confidence:** medium  
-**why_it_matters:** Useful negative constraint against overfitting on academic prestige as the only route.  
-**next_evidence_needed:** Hiring data beyond public postings.  
+**claim_id:** C12\
+**claim_text:** It is risky to infer that frontier-lab-readiness requires a PhD or heavy publications for all technical roles.\
+**source:** Public job postings emphasize systems, engineering, open-source, and practical large-scale ML experience; Google DeepMind RE and OpenAI/Anthropic/xAI roles do not uniformly require a PhD. citeturn14search1turn10search3turn11search0turn12search2turn15search1\
+**source_type:** job_post\
+**claim_family:** career_strategy\
+**evidence_status:** contextualized\
+**confidence:** medium\
+**why_it_matters:** Useful negative constraint against overfitting on academic prestige as the only route.\
+**next_evidence_needed:** Hiring data beyond public postings.\
 **action_implication:** Build empirical proof-of-work instead of assuming degree signaling is sufficient or necessary.
 
 ## Claims needing caution

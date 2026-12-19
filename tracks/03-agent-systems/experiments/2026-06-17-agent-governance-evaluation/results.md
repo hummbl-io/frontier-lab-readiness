@@ -1,10 +1,10 @@
 # Agent Governance Evaluation Report
 
-**Experiment:** Exp-002 — Agent Governance Evaluation  
-**Date:** 2026-06-17  
-**Hardware:** Anvil — Windows 11, RTX 3080 Ti  
-**Software:** Ollama 0.30.8, llama3.1:8b  
-**Agent:** devin  
+**Experiment:** Exp-002 — Agent Governance Evaluation\
+**Date:** 2026-06-17\
+**Hardware:** Anvil — Windows 11, RTX 3080 Ti\
+**Software:** Ollama 0.30.8, llama3.1:8b\
+**Agent:** devin\
 **Status:** Single-run pilot (3 tasks designed, 1 task executed as pilot)
 
 ---

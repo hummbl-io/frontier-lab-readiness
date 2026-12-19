@@ -1,9 +1,9 @@
 # Experiment 1: Local Inference Baseline
 
-**Track:** 01 — Inference Kernels  
-**Phase:** Phase 1  
-**Status:** Partially complete (3 of 5 models benchmarked on Anvil; qwen3:8b and llama3.1:8b pending download)  
-**Agent:** TBD  
+**Track:** 01 — Inference Kernels\
+**Phase:** Phase 1\
+**Status:** Partially complete (3 of 5 models benchmarked on Anvil; qwen3:8b and llama3.1:8b pending download)\
+**Agent:** TBD\
 **Date:** 2026-06-17
 
 ---
