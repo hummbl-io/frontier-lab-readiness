@@ -96,6 +96,25 @@ Every track artifact must satisfy:
 2. Read [`decisions/ADR-0001-frontier-readiness-scope.md`](decisions/ADR-0001-frontier-readiness-scope.md) for governance constraints.
 3. Pick a track and open its `README.md`.
 
+## Check a snapshot before sharing
+
+Stage the files you intend to publish, then run these commands at the repository
+root with Git 2.43+ and Python 3.12.
+
+```sh
+python -I scripts/check_public_tree.py
+python -I -m unittest discover -s tests -v
+```
+
+The [snapshot check](scripts/check_public_tree.py) reads the full Git index.
+It flags common credential patterns and merge conflict markers without logging
+matches or filenames. Files over 1 MiB produce a warning. Exit code 1 means a
+pattern matched and 2 means the check could not finish.
+
+Review the staged changes locally for sensitive paths, personal information,
+unpublished material and other secrets. A clean result covers only the listed
+patterns. The checks do not run experiments or validate their conclusions.
+
 ---
 
 ## License
